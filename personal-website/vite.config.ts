@@ -3,8 +3,8 @@ import vue from '@vitejs/plugin-vue'
 import { resolve } from 'path'
 
 export default defineConfig({
-  /** Gitee Pages: https://zhang-yansui.gitee.io/hercrz/ */
-  base: '/hercrz/',
+  /** GitHub Pages: https://zhangyansui9-svg.github.io/rcrz/ */
+  base: '/rcrz/',
   plugins: [vue()],
   resolve: {
     alias: {
